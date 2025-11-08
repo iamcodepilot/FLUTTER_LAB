@@ -1,0 +1,23 @@
+name: flutter_ex9
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Compatible Firebase dependencies
+  firebase_core: ^2.32.0
+  cloud_firestore: ^4.11.0
+
+
+flutter:
+  uses-material-design: true
